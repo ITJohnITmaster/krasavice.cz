@@ -5,18 +5,14 @@
 </head>
 
 <body>
-<h1>Moravské vıbìr</h1>
+<h1>MoravskÃ© vÃ½bÄ›r</h1>
 <form method="get" action="index.html">
-Event: <select name="event">
-<option value=0>--|Vyber událost|--</option>
-<option value=1>Setkání ve Stráku</option>
-<option value=2>Krasavice</option>
-</select>
+Event: <input type="text" name="event">
 <input type="submit">
 </form>
 
 <?php
-if($_GET["event"]==1){echo "Rodinné setkání";}
+if($_GET["event"]==1){echo "RodinnÃ© setkÃ¡nÃ­";}
 if($_GET["event"]==2){echo "Krasavice";}
 ?>
 </body>
