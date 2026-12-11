@@ -12,8 +12,8 @@ Event: <input type="text" name="event">
 </form>
 
 <?php
-if($_GET["event"]==1){echo "Rodinné setkání";}
-if($_GET["event"]==2){echo "Krasavice";}
+if($_GET["event"]=="setkani"){echo "Rodinné setkání";}
+if($_GET["event"]=="krasava"){echo "Krasavice";}
 ?>
 </body>
 </html>
