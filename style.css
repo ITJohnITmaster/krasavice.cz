@@ -12,3 +12,35 @@ footer a{
   color: #4da6ff;
   text-decoration: none;
 }
+.vyber-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font-family: system-ui, sans-serif;
+}
+
+.vyber-form select,
+.vyber-form input[type="submit"] {
+    padding: 10px 14px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+}
+
+.vyber-form select {
+    background-color: #ffffff;
+    color: #0f172a;
+    min-width: 180px;
+}
+
+.vyber-form input[type="submit"] {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+    cursor: pointer;
+}
+
+.vyber-form input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
