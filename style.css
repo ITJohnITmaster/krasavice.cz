@@ -8,3 +8,7 @@ footer{
   padding: 20px;
   margin-top: 40px;
 }
+footer a{
+  color: #4da6ff;
+  text-decoration: none;
+}
